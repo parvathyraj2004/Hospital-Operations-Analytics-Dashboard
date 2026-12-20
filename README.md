@@ -46,3 +46,8 @@ The project uses hospital emergency room wait-time data containing information r
 ## Conclusion
 This project demonstrates the use of Microsoft Excel for hospital operations analysis, data visualization, and interactive dashboard development.
 
+## Dashboard Screenshot
+Hospital Operations Analytics Dashboard
+Screenshot 2026-11-13 194805.png
+
+
